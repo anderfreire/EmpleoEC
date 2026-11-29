@@ -1,0 +1,8 @@
+{
+  "name": "Remix EmpleoEC",
+  "description": "Cliente Android minimalista, open source y 100 % local para consultar ofertas laborales públicas y privadas en Ecuador, guardar vacantes offline y recibir alertas automáticas sin cuentas ni recolección de datos personales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
