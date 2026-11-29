@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/anderfeire/EmpleoEC/releases/tag/v1.0.0">
+  <a href="https://github.com/anderfeire/EmpleoEC/releases/latest">
     <img src="https://img.shields.io/github/v/release/anderfreire/EmpleoEC?label=Versi%C3%B3n&color=10A37F&style=flat-square" alt="Última versión" />
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+" />
